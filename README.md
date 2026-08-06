@@ -2,9 +2,13 @@
 Data Transformation and Modelling Description
 A concise, professional description you can paste into your GitHub README to explain the Data Transformation and Modelling work for your E‑Commerce Sales Database project in Excel. It covers goals, inputs, transformation pipeline, modelling decisions, key calculations, validation, and usage notes.
 
+-------------------------------
+
 Overview
 Purpose: Prepare, clean, and model raw e‑commerce data so it becomes a reliable, analysis‑ready dataset for reporting and dashboards in Excel and downstream BI tools.
 Outcome: A normalized Excel workbook containing structured tables, a documented data model, reusable transformation steps, and a set of validated measures and views for reporting.
+
+-----------------------------------
 
 Data Sources and Ingestion
 Sources included
@@ -22,6 +26,7 @@ Payments and refunds: Payments.csv with PaymentID, OrderID, Amount, PaymentDate,
 Ingestion notes
 
 Files are imported into Excel as structured Tables (Insert → Table) to preserve schema and enable refreshable queries.
+----------------------------------------
 
 Use Power Query (Get & Transform) to connect to CSV/XLSX sources and create repeatable import steps.
 Transformation Pipeline
